@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"aeromissiles:block/radar"},"facing=east":{"model":"aeromissiles:block/radar","y":90},"facing=south":{"model":"aeromissiles:block/radar","y":180},"facing=west":{"model":"aeromissiles:block/radar","y":270},"facing=up":{"model":"aeromissiles:block/radar","x":270},"facing=down":{"model":"aeromissiles:block/radar","x":90}}}

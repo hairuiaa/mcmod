@@ -1,0 +1,18 @@
+{
+  "itemGroup.aeromissiles": "Aeronautic Missiles",
+  "block.aeromissiles.avionics_core": "Avionics Core",
+  "block.aeromissiles.radar": "Fire-Control Radar",
+  "block.aeromissiles.hardpoint": "Missile Hardpoint",
+  "item.aeromissiles.active_radar_missile": "Active Radar Missile",
+  "item.aeromissiles.radar_helmet": "Radar Flight Helmet",
+  "entity.aeromissiles.active_radar_missile": "Active Radar Missile",
+  "hud.aeromissiles.online": "RADAR HUD ONLINE",
+  "hud.aeromissiles.server_authoritative": "Use radar block to lock; use hardpoint to fire",
+  "message.aeromissiles.radar.no_tracks": "Radar: no tracks",
+  "message.aeromissiles.radar.no_lockable_tracks": "Radar: no lockable full contacts",
+  "message.aeromissiles.radar.locked": "Radar: target locked",
+  "message.aeromissiles.hardpoint.empty": "Hardpoint: no missile loaded",
+  "message.aeromissiles.hardpoint.cooldown": "Hardpoint: launcher cooling down",
+  "message.aeromissiles.hardpoint.no_lock": "Hardpoint: no radar lock",
+  "message.aeromissiles.hardpoint.fired": "Fox Three"
+}

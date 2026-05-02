@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"aeromissiles:block/hardpoint"},"facing=east":{"model":"aeromissiles:block/hardpoint","y":90},"facing=south":{"model":"aeromissiles:block/hardpoint","y":180},"facing=west":{"model":"aeromissiles:block/hardpoint","y":270},"facing=up":{"model":"aeromissiles:block/hardpoint","x":270},"facing=down":{"model":"aeromissiles:block/hardpoint","x":90}}}

@@ -1,0 +1,11 @@
+{
+  "boost_acceleration": 0.16,
+  "boost_ticks": 45,
+  "cruise_speed": 3.2,
+  "max_turn_degrees_per_tick": 5.0,
+  "active_range": 180.0,
+  "seeker_range": 420.0,
+  "seeker_half_angle_degrees": 35.0,
+  "max_life_ticks": 600,
+  "explosion_power": 4.0
+}
